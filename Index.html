@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presente de Aniversário 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f766e, #064e3b);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 380px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+    .value {
+      font-size: 36px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: #a7f3d0;
+    }
+    .pix-box {
+      background: rgba(0,0,0,0.25);
+      padding: 12px;
+      border-radius: 12px;
+      word-break: break-all;
+      font-size: 12px;
+      margin: 15px 0;
+    }
+    button {
+      background: #22c55e;
+      border: none;
+      border-radius: 12px;
+      padding: 14px;
+      width: 100%;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #064e3b;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #4ade80;
+    }
+    footer {
+      margin-top: 15px;
+      font-size: 12px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎉 Presente de Aniversário 🎂</h1>
+    <p>Se quiser me presentear, é só usar o Pix abaixo 💚</p><div class="value">R$ 50,00</div>
+
+<p><strong>Pix Copia e Cola</strong></p>
+<div class="pix-box" id="pix">
+  00020126450014br.gov.bcb.pix0123thiago_nsou@hotmail.com520400005303986540550.005802BR5923Thiago Nascimento Sousa6009Sao Paulo62290525REC695746269469B3882885366304A4D3
+</div>
+
+<button onclick="copiarPix()">📋 Copiar chave Pix</button>
+<button onclick="abrirPix()">💸 Pagar com Pix</button>
+
+<footer>
+  Thiago Nascimento Sousa • São Paulo
+</footer>
+
+  </div>  <script>
+    function copiarPix() {
+      const pix = document.getElementById('pix').innerText;
+      navigator.clipboard.writeText(pix).then(() => {
+        alert('Código Pix copiado! Agora é só colar no app do banco 😊');
+      });
+    }
+    function abrirPix() {
+      const pix = document.getElementById('pix').innerText;
+      window.location.href = 'pix://' + pix;
+    }
+  </script></body>
+</html>
